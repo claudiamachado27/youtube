@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="./imagens/icon-youtube.png" type="image/png">
+   <link rel="stylesheet" href="./css/stylecopy.css"> 
+   <title>Youtube</title>
+   <!-- Fonte Roboto (padrão do YouTube) -->
+   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+   <header>
+      <!-- Bloco de Logo e Menu Hamburguer -->
+      <div class="logo-menu">
+         <!-- SVG Menu Hamburguer -->
+         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 12H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 6H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M3 18H21" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+         </svg>
+         <!-- Placeholder para Logo (assumindo que existe uma imagem) -->
+         <img src="./imagens/logo-toutube.png" alt="Logo Youtube">
+      </div>
+      
+      <!-- Contêiner de Busca (apenas desktop) -->
+      <div class="search-container">
+         <div class="search-bar">
+            <input type="text" placeholder="Pesquisar">
+            <button class="search-button">
+               <!-- SVG Pesquisar -->
+               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M11 19C15.4183 19 19 15.4183 19 11C19 6.58172 15.4183 3 11 3C6.58172 3 3 6.58172 3 11C3 15.4183 6.58172 19 11 19Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M21 21L16.65 16.65" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+               </svg>               
+            </button>
+         </div>
+         <button class="mic-button">
+            <!-- SVG Microfone -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path d="M12 17C14.7614 17 17 14.7614 17 12V6C17 3.23858 14.7614 1 12 1C9.23858 1 7 3.23858 7 6V12C7 14.7614 9.23858 17 12 17Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+               <path d="M19 12V14C19 17.866 15.866 21 12 21C8.13401 21 5 17.866 5 14V12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+               <path d="M12 21V23" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+         </button>
+      </div>
+
+      <!-- Ações (Notificação, Sign In) -->
+      <div class="notification-actions">
+         <button class="action-dots">
+            <!-- SVG 3 Pontos -->
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path d="M12 7V7.01M12 12V12.01M12 17V17.01" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+         </button>
+         
+         <button class="sign-in-button">
+            <!-- SVG Perfil -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path d="M19 21V19C19 17.9391 18.5786 16.9217 17.8284 16.1716C17.0783 15.4214 16.0609 15 15 15H9C7.93913 15 6.92172 15.4214 6.17157 16.1716C5.42143 16.9217 5 17.9391 5 19V21M12 12C14.2091 12 16 10.2091 16 8C16 5.79086 14.2091 4 12 4C9.79086 4 8 5.79086 8 8C8 10.2091 9.79086 12 12 12Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Iniciar sessão
+         </button> 
+      </div>  
+   </header>
+
+   <main>
+      <!-- Conteúdo do Vídeo Principal e Descrição (Fica no lado esquerdo no Desktop) -->
+      <div class="video-content-wrapper">
+         <div class="video">
+            <!-- 1. Reprodutor de Vídeo -->
+            <div class="video-player">
+               <!-- Coloque aqui o iframe do seu vídeo -->
+               <iframe width="952px" height="537px" src="https://www.youtube.com/embed/_xly_59WLcc?si=FqO0gxhbmzOmfvTe" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+   
+            <!-- 2. Título do Vídeo -->
+            <div class="video-player-title">
+               <h1>ATUALIZAÇÃO 2025: MacBook Air M1 2020 com dois monitores (Resolvido gastando menos de 80€)</h1>
+            </div>
+   
+            <!-- 3. Informações do Canal e Subscrição -->
+            <div class="channel-infos">
+               <div class="channel">
+                  <div class="channel-avatar">
+                        <img src="https://yt3.ggpht.com/0SCnNCSWytAkoxPXN8t_i6aDbjFKBJ6Hy2QXM0uNl8_ymInJxn0fmCZviVf5Y3H_raVWfC6LIQ=s88-c-k-c0x00ffffff-no-rj" alt="Canal Claudia Machado">
+                  </div>
+   
+                  <div class="channel-details">
+                     <h3>Claudia Machado</h3>
+                     <p>1,5 Mil subscritores</p>
+                  </div>
+               </div>
+   
+               <div class="subscribe-channel">
+                  <button>Subscrever</button>
+               </div>
+            </div>
+            
+            <!-- CONTÊINER PRINCIPAL PARA AÇÕES (Alinhamento Horizontal) -->
+            <div class="action-scroll-container">
+               
+               <!-- Grupo de Likes e Dislikes (Container único arredondado) -->
+               <div class="like-dislike-group">
+                  <button class="like-button" aria-label="Gosto">
+                     <!-- SVG de Gostei -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z"/></svg>
+                        <p>2K</p>
+                  </button>
+   
+                  <button class="dislike-button" aria-label="Não Gosto">
+                     <!-- SVG de Não Gostei  -->
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z" transform="rotate(180 12 12)"/></svg>
+                                          
+                  </button>
+               </div>
+               
+               <!-- Botão Partilhar -->
+               <button class="action-button" aria-label="Partilhar">
+                    <!-- ÍCONE DE PARTILHAR SVG ATUALIZADO -->
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 12v1a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-1"/>
+                        <path d="M16 5l-4-4-4 4"/>
+                        <path d="M12 1v12"/>
+                    </svg>
+                    <span>Partilhar</span>
+                </button>
+               
+               <!-- Botão Guardar -->
+               <button class="action-button">
+                  <!-- SVG de Guardar -->
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M19 21V5C19 4.46957 18.7893 3.96086 18.4142 3.58579C18.0391 3.21071 17.5304 3 17 3H7C6.46957 3 5.96086 3.21071 5.58579 3.58579C5.21071 3.96086 5 4.46957 5 5V21L12 17L19 21Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  Guardar
+               </button>
+               
+               <!-- Botão Mais Ações (3 Pontos) -->
+               <button class="action-button">
+                  <!-- SVG de 3 Pontos Verticais (Mais Ações) -->
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                     <path d="M12 7V7.01M12 12V12.01M12 17V17.01" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+               </button>
+            </div>
+            
+            <!-- Conteúdo da Descrição  -->
+            <div class="video-description">
+                <p>🔔 Inscreva-se e ative as notificações para não perder as novidades!</p>
+                <p>Após várias pesquisas na Internet e depois de ver muitos vídeos no Youtube, resolvi postar uma solução para quem precisa trabalhar com 2 monitores externos no Macbook air M1 2020 por somente 79,99€.  
+               <br><br>Atualização: Funciona com o macOS Ventura! Se estiver a aparecer uma exclamação (!) no DisplayLink na aba superior com a seguinte mensagem: "Please allow Screen Record permission",  vá em "System Preferences" (Preferências do Sistema) clique na aba "Privacy" (Privacidade) e desça até "Screen Recording" (Gravação do Ecrã) e marque "Display Link Manager", caso esteja marcado, desmarque e marque novamente.
+                 </p>           
+            </div>
+         </div>
+      </div>
+
+      <!-- SEÇÃO LATERAL DIREITA (Vídeos Sugeridos) -->
+      <aside class="suggested-videos">
+         <div class="filter-bar">
+            <h3>Vídeos Sugeridos</h3>
+         </div>
+         
+         <!-- Lista de Vídeos -->
+         <div class="video-list">
+             <!-- Item de Vídeo Sugerido 1 -->
+             <div class="suggested-video-item">
+                 <div class="thumbnail">
+                     <img src="./imagens/download-1.jpg" alt="Thumbnail Vídeo Sugerido">
+                     <span class="duration">10:30</span>
+                 </div>
+                 <div class="video-details">
+                     <p class="title">HTML e CSS: ferramentas necessárias</p>
+                     <p class="channel-name">Canal de Exemplo</p>
+                     <p class="views-time">200 visualizações - há 2 dias</p>
+                 </div>
+             </div>
+
+             <!-- Item de Vídeo Sugerido 2 -->
+             <div class="suggested-video-item">
+                <div class="thumbnail">
+                    <img src="./imagens/download-2.jpg" alt="Thumbnail Vídeo Sugerido">
+                    <span class="duration">05:15</span>
+                </div>
+                <div class="video-details">
+                    <p class="title">Curso Completo: HTML & CSS</p>
+                    <p class="channel-name">Dev Master</p>
+                    <p class="views-time">2,2 mil visualizações - há 4 meses</p>
+                </div>
+            </div>
+
+            <!-- Item de Vídeo Sugerido 3 -->
+            <div class="suggested-video-item">
+                <div class="thumbnail">
+                    <img src="./imagens/download-3.jpg" alt="Thumbnail Vídeo Sugerido">
+                    <span class="duration">1:00</span>
+                </div>
+                <div class="video-details">
+                    <p class="title">Aprender React em 1 minuto</p>
+                    <p class="channel-name">Tech News</p>
+                    <p class="views-time">1,2 mil visualizações - há 1 mês</p>
+                </div>
+            </div>
+            <!-- Item de Vídeo Sugerido 4 -->
+            <div class="suggested-video-item">
+                <div class="thumbnail">
+                    <img src="./imagens/download-4.jpg" alt="Thumbnail Vídeo Sugerido">
+                    <span class="duration">5:00</span>
+                </div>
+                <div class="video-details">
+                    <p class="title">HTML e CSS: Imagem de fundo</p>
+                    <p class="channel-name">Tech News</p>
+                    <p class="views-time">30 mil visualizações - há 7 meses</p>
+                </div>
+            </div>
+            <!-- Item de Vídeo Sugerido 5 -->
+            <div class="suggested-video-item">
+                <div class="thumbnail">
+                    <img src="./imagens/download-5.jpg" alt="Thumbnail Vídeo Sugerido">
+                    <span class="duration">3:10</span>
+                </div>
+                <div class="video-details">
+                    <p class="title">Tomar um tranco me fez deixar de ODIAR Programação</p>
+                    <p class="channel-name">Techno Days</p>
+                    <p class="views-time">1,6 mil visualizações - há 2 meses</p>
+                </div>
+            </div>
+         </div>
+      </aside>
+   </main>
+</body>
+</html>
